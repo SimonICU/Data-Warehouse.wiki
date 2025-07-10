@@ -1,0 +1,6 @@
+|EVENT_CD|DISPLAY|Label in front end|
+|--------|-------|------------------|
+|202247069|Anticoagulation mode||
+|1153316581|Set calcium ratio||
+|1153316631|Set citrate ratio||
+|1153316139|CRRT Heparin||
