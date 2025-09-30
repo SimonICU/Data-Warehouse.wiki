@@ -3,7 +3,7 @@ This is an evolving document about how to query the data warehouse of Millennium
 
 1. Most of the flowsheet type data are in the CLINICAL_EVENTS table. Medicines administration is also in here.
 
-2. Location of the patient is related to the Encounter:(WikiPage)
+2. Location of the patient is related to the Encounter: [Patient locations in CDW](WikiPage)
 
 3. Patients and Staff/Users are all in the PERSON table
 
