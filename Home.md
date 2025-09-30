@@ -1,17 +1,16 @@
-# MILL_DIR_CLINICAL_EVENT
+This is an evolving document about how to query the data warehouse of Millennium data.
 
-This has pretty much every observation in. Table is massive. Not sure of indexing
 
-SELECT```
+1. Most of the flowsheet type data are in the CLINICAL_EVENTS table. Medicines administration is also in here.
 
-PERSON_ID
-,EVENT_CD
-,UPDT_DT_TM
-,START_DT_TM
-,code.DISPLAY
-,EVENT_TAG
+2. Location of the patient is related to the Encounter: [text](url)
 
-FROM BH_Datawharehouse.[dbo].[MILL_DIR_CLINICAL EVENT] WITH (NOLOCK)
-LEFT JOIN BH_Datawharehouse.[dbo].[MILL_DIR_CODE_VALUE] AS code ON EVENT_CD=CODE_VALUE
+3. Patients and Staff/Users are all in the PERSON table
 
-WHERE EVENT_CD in (.....)
+4. Medications
+
+
+Outstanding things:
+* If data are corrected how does that be reflected (I presume something to do with update)
+* Frequency/schedule of ETL to data warehouse
+* 
