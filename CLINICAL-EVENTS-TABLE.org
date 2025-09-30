@@ -1,0 +1,22 @@
+This table is massive! It seems to contain everything that is on the flowsheets.
+
+SQ*** L code example
+
+=SELECT=
+
+PERSON_ID ,EVENT_CD ,UPDT_DT_TM ,START_DT_TM ,code.DISPLAY ,EVENT_TAG
+
+=FROM= BH_Datawharehouse.[dbo].[MILL_DIR_CLINICAL EVENT] WITH (NOLOCK)
+
+ =LEFT JOIN= BH_Datawharehouse.[dbo].[MILL_DIR_CODE_VALUE] AS code ON EVENT_CD=CODE_VALUE
+
+=WHERE= EVENT_CD in (.....)
+
+*** Codes for events
+
+|EVENT_CD|DISPLAY|Label in front end|
+|--------|-------|------------------|
+|202247069|Anticoagulation mode||
+|1153316581|Set calcium ratio||
+|1153316631|Set citrate ratio||
+|1153316139|CRRT Heparin||
